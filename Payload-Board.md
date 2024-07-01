@@ -25,4 +25,6 @@
 
 ### SD Card
 
+### GPIO Header Pins
+
 ## PCB Design
