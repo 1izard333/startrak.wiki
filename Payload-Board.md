@@ -1,7 +1,7 @@
-# Payload Board
+# **Payload Board**
 
 
-## Schematics
+## **Schematics**
 
 ### GPS Schematic 
 ![image](https://github.com/1izard333/startrak/assets/170267789/04f95630-616d-436f-aaf5-cc9066ed8152)
@@ -15,7 +15,7 @@
 ![image](https://github.com/1izard333/startrak/assets/170267789/7e69e6f3-0b72-437b-8a1d-d56b4f147a01)
 
 
-## Component Overview
+## **Component Overview**
 ### SAM-M10Q
 
 ### SAM-M8Q
@@ -32,4 +32,4 @@
 
 ### GPIO Header Pins
 
-## PCB Design
+## **PCB Design**
