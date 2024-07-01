@@ -7,4 +7,4 @@ STAR-TRAK is a University of New Mexico and COSMIAC student lead experimental GP
 ## LANL Sounding Rocket
 
 
-## STAR-TRK BOM
+## STAR-TRAK BOM
