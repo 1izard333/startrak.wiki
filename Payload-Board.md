@@ -2,7 +2,6 @@
 
 
 ## Schematics
-[starTrakPayloadBoard.pdf](https://github.com/user-attachments/files/16058116/starTrakPayloadBoard.pdf)
 
 ### GPS Schematic 
 
