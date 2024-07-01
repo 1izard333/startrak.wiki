@@ -17,6 +17,7 @@
 
 ## **Component Overview**
 ### SAM-M10Q
+The ublox SAM-M10Q GPS 
 
 ### SAM-M8Q
 
