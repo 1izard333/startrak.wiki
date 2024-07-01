@@ -8,6 +8,8 @@
 ### Memory Schematic
 
 ### MCU Schematic
+![image](https://github.com/1izard333/startrak/assets/170267789/7e69e6f3-0b72-437b-8a1d-d56b4f147a01)
+
 
 
 ## Component Overview
