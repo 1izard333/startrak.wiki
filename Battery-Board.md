@@ -4,7 +4,11 @@
 ## Schematics
 
 
-## Pin Overview
+## Component Overview
+
+### Batteries
+
+### GPIO Header Pins
 
 
 ## PCB Design
