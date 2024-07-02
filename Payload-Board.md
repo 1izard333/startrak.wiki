@@ -23,11 +23,11 @@
 
 SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS platform and provides exceptional sensitivity and acquisition time for all L1 GNSS signals
 
-> **VCC**: connected to 3.6v for power, has 100uf decupling capacitor (is capacitor the correct orientation???)
+> **VCC**: connected to 3.3v for power, has 10uf decupling capacitor
 
-> **VIO**: connected to the 3.6v power supply
+> **VIO**: connected to the 3.3v power supply
 
-> **VBCKP**: connected to the 3.6v power supply
+> **VBCKP**: connected to the 3.3v power supply
 
 > **RESET**: to be left open as there is an internal pull up resistor so no external one is required 
 
@@ -43,7 +43,7 @@ SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS pl
 
 > **EXTINT**: leave open if not used
 
-> **TIMEPULSE**: ??? (leave open if not used)
+> **TIMEPULSE**: connected to MCU by offsheet connector
 
 > **GND**: all GND are grounded
 
@@ -57,11 +57,11 @@ SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS pl
 
 The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the exceptional performance of the u-blox M8 multi-GNSS engine. The SAM-M8Q module offers high sensitivity and minimal acquisition times in an ultra-compact form factor.
 
-> **VCC**: connected to 3.6v for power, has 100uf decupling capacitor 
+> **VCC**: connected to 3.3v for power, has 10uf decupling capacitor 
 
-> **VCCIO**: connected to the 3.6v power supply
+> **VCCIO**: connected to the 3.3v power supply
 
-> **VBCKP**: connected to the 3.6v power supply
+> **VBCKP**: connected to the 3.3v power supply
 
 > **RESET**: left open as not used, not driven high as instructed by integration manual 
 
@@ -77,7 +77,7 @@ The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the except
 
 > **EXTINT**: leave open if not used 
 
-> **TIMEPULSE**: ???? (leave open if not used) 
+> **TIMEPULSE**: connected to MCU by offsheet connector 
 
 > **GND**: all GND are grounded
 
@@ -91,21 +91,21 @@ The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the except
 
 The u-blox concurrent CAM-M8 series GNSS antenna modules benefit from the exceptional performance of the u-blox M8 multi-GNSS (GPS/QZSS, GLONASS, GALILEO and BeiDou) engine in an industry proven form factor. The CAM-M8 modules offer high sensitivity and strong signal levels in an ultra-compact form factor. 
 
-> ******VCC******: connected to 3.6v for power (peak power as instructed by manual), has 100uf decupling capacitor 
+> ******VCC******: connected to 3.3v for power, has 10uf decupling capacitor 
 
-> ******VCCIO******: connected to the 3.6v power supply
+> ******VCCIO******: connected to the 3.3v power supply
 
-> ******VBCKP******: connected to the 3.6v power supply
+> ******VBCKP******: connected to the 3.3v power supply
 
-> ******RESET******: left open as called by integration manual, was going to add pull up resistor however it is advised against
+> ******RESET******: left open as it is not in use, called by integration manual
 
 > ******EXTINT******: left open as it is not in use, called by integration manual
 
-> ******DSEL******: left open as called by integration manual, was going to add pull up resistor however it is advised against
+> ******DSEL******: left open as it is not in use, called by integration manual
 
 > ******LNA EN******: left open as it is not in use, called by integration manual
 
-> ******TIMEPULSE******: ???
+> ******TIMEPULSE******: connected to MCU by offsheet connector
 
 > ******RXD******: connected to MCU by offsheet connector, includes 220 ohm resistor as instructed by manual 
 
