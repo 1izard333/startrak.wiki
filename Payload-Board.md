@@ -18,29 +18,29 @@
 ## **Component Overview**
 ### SAM-M10Q
 SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS platform and provides exceptional sensitivity and acquisition time for all L1 GNSS signals
-**VCC**: connected to 3.6v for power, has 100uf decupling capacitor (is capacitor the correct orientation???)
+> **VCC**: connected to 3.6v for power, has 100uf decupling capacitor (is capacitor the correct orientation???)
 
-**VIO**: connected to the 3.6v power supply
+> **VIO**: connected to the 3.6v power supply
 
-**VBCKP**: connected to the 3.6v power supply
+> **VBCKP**: connected to the 3.6v power supply
 
-**RESET**: to be left open as there is an internal pull up resistor so no external one is required 
+> **RESET**: to be left open as there is an internal pull up resistor so no external one is required 
 
-**SAFEBOOT**: leave open if not used 
+> **SAFEBOOT**: leave open if not used 
 
-**RXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration 
+> **RXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration 
 
-**TXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration
+> **TXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration
 
-**SCL**: connected to MCU by offsheet connector
+> **SCL**: connected to MCU by offsheet connector
 
-**SDA**: connected to MCU by offsheet connector
+> **SDA**: connected to MCU by offsheet connector
 
-**EXTINT**: leave open if not used
+> **EXTINT**: leave open if not used
 
-**TIMEPULSE**: ??? (leave open if not used)
+> **TIMEPULSE**: ??? (leave open if not used)
 
-**GND**: all GND are grounded
+> **GND**: all GND are grounded
 
 
 
