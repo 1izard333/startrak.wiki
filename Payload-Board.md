@@ -84,13 +84,51 @@ The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the except
 
 
 ### CAM-M8Q
+
 Datasheet
+
 Integration Manual
 
+> ******VCC******: connected to 3.6v for power (peak power as instructed by manual), has 100uf decupling capacitor 
+
+> ******VCCIO******: connected to the 3.6v power supply
+
+> ******VBCKP******: connected to the 3.6v power supply
+
+> ******RESET******: left open as called by integration manual, was going to add pull up resistor however it is advised against
+
+> ******EXTINT******: left open as it is not in use, called by integration manual
+
+> ******DSEL******: left open as called by integration manual, was going to add pull up resistor however it is advised against
+
+> ******LNA EN******: left open as it is not in use, called by integration manual
+
+> ******TIMEPULSE******: ???
+
+> ******RXD******: connected to MCU by offsheet connector, includes 220 ohm resistor as instructed by manual 
+
+>****** SCL******: connected to MCU by offsheet connector
+
+> ******SDA******: connected to MCU by offsheet connector
+
+> ******TXD******: connected to MCU by offsheet connector, includes a 220 ohm resistor as instructed by the integration manual 
+
+> SAFEBOOT: leave open as instructed by the integration manual 
+
+> RF OUT: connected to RF IN as the internal antenna is being used 
+
+> RF IN: connected to RF OUT as the internal antenna is being used
+
+> RESERVED (2, 28): leave open as instructed by the integration manual
+
+> GND: all GND are grounded
 
 ### TMS320F280049CPZS
+
 Datasheet
+
 Integration Manual
+
 
 
 ### Oscillator
