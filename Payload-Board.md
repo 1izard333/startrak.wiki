@@ -43,7 +43,13 @@ SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS pl
 **GND**: all GND are grounded
 
 
+***
+
 ### SAM-M8Q
+
+
+***
+
 
 ### CAM-M8Q
 
