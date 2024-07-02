@@ -50,8 +50,37 @@ SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS pl
 
 
 ### SAM-M8Q
-Datasheet
-Integration Manual
+
+[Datasheet](https://github.com/1izard333/startrak/blob/main/componentDocuments/SAM-M8Q_DataSheet.pdf)
+
+[Integration Manual](https://github.com/1izard333/startrak/blob/main/componentDocuments/SAM-M8Q%20Hardware%20Integration%20Manual.pdf)
+
+The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the exceptional performance of the u-blox M8 multi-GNSS engine. The SAM-M8Q module offers high sensitivity and minimal acquisition times in an ultra-compact form factor.
+
+> **VCC**: connected to 3.6v for power, has 100uf decupling capacitor 
+
+> **VCCIO**: connected to the 3.6v power supply
+
+> **VBCKP**: connected to the 3.6v power supply
+
+> **RESET**: left open as not used, not driven high as instructed by integration manual 
+
+> **SAFEBOOT**: leave open if not used 
+
+> **RXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration
+
+> **TXD**: connected to MCU by offsheet connector, add 220 ohm resistor to help with noise filtration
+
+> **SCL**: connected to MCU by offsheet connector
+
+> **SDA**: connected to MCU by offsheet connector
+
+> **EXTINT**: leave open if not used 
+
+> **TIMEPULSE**: ???? (leave open if not used) 
+
+> **GND**: all GND are grounded
+
 
 
 ### CAM-M8Q
