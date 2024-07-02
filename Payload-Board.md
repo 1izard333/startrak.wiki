@@ -12,7 +12,7 @@
 
 
 ### MCU Schematic
-![image](https://github.com/1izard333/startrak/assets/170267789/7e69e6f3-0b72-437b-8a1d-d56b4f147a01)
+![image](https://github.com/1izard333/startrak/assets/170267789/e16dd761-3574-4d77-b90e-8ef280a885f5)
 
 
 ## **Component Overview**
