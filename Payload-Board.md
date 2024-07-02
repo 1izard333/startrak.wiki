@@ -85,9 +85,9 @@ The u-blox concurrent SAM-M8Q GNSS patch antenna module benefits from the except
 
 ### CAM-M8Q
 
-Datasheet
+[Datasheet](https://github.com/1izard333/startrak/blob/main/componentDocuments/CAM-M8-FW3_DataSheet.pdf)
 
-Integration Manual
+[Integration Manual](https://github.com/1izard333/startrak/blob/main/componentDocuments/CAM-M8-Integration-Manual.pdf)
 
 > ******VCC******: connected to 3.6v for power (peak power as instructed by manual), has 100uf decupling capacitor 
 
@@ -107,27 +107,28 @@ Integration Manual
 
 > ******RXD******: connected to MCU by offsheet connector, includes 220 ohm resistor as instructed by manual 
 
->****** SCL******: connected to MCU by offsheet connector
+> ******SCL******: connected to MCU by offsheet connector
 
 > ******SDA******: connected to MCU by offsheet connector
 
 > ******TXD******: connected to MCU by offsheet connector, includes a 220 ohm resistor as instructed by the integration manual 
 
-> SAFEBOOT: leave open as instructed by the integration manual 
+> **SAFEBOOT**: leave open as instructed by the integration manual 
 
-> RF OUT: connected to RF IN as the internal antenna is being used 
+> **RF OUT**: connected to RF IN as the internal antenna is being used 
 
-> RF IN: connected to RF OUT as the internal antenna is being used
+> **RF IN**: connected to RF OUT as the internal antenna is being used
 
-> RESERVED (2, 28): leave open as instructed by the integration manual
+> **RESERVED (2, 28)**: leave open as instructed by the integration manual
 
-> GND: all GND are grounded
+> **GND**: all GND are grounded
+
 
 ### TMS320F280049CPZS
 
-Datasheet
+[Datasheet](https://github.com/1izard333/startrak/blob/main/componentDocuments/tms320f280049c.pdf)
 
-Integration Manual
+[Integration Manual](https://www.ti.com/lit/ug/sprui33h/sprui33h.pdf?ts=1719900727440&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
 
 
