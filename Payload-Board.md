@@ -18,8 +18,11 @@
 ## **Component Overview**
 ### SAM-M10Q
 [Datasheet](https://github.com/1izard333/startrak/blob/main/componentDocuments/SAM-M10Q_DataSheet.pdf)
+
 [Integration Manual](https://github.com/1izard333/startrak/blob/main/componentDocuments/SAM-M10Q_IntegrationManual.pdf)
+
 SAM-M10Q patch-antenna module features the u-blox M10 standard precision GNSS platform and provides exceptional sensitivity and acquisition time for all L1 GNSS signals
+
 > **VCC**: connected to 3.6v for power, has 100uf decupling capacitor (is capacitor the correct orientation???)
 
 > **VIO**: connected to the 3.6v power supply
